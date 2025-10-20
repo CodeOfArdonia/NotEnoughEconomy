@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "random_economy:cheque_table",
+    "random_economy:trade_station"
+  ]
+}
